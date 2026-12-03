@@ -192,27 +192,10 @@ glab issue create \
 ```bash
 for group in {praxisprojekt-01-demo,praxisprojekt-02-demo}; do \
 glab issue create \
- --title "WICHTIG: individuelle WSEG-Modulevaluation ausfüllen bis ... ‼️" \
- --description " \
- `echo "\
- Als Dozenten (@bkj1, @tem1) des Kurses WSEG möchten wir und unser Institutsleiter (@smm15) anonyme und ehrliche **quantitative Ergebnisse** zu unseren Kursdurchführungen erhalten, um zukünftig Verbesserungen vornehmen zu können. Wir erinnern hiermit **alle Teammitglieder**, sofern noch nicht bereits erledigt: \n \
- 1. Bitte die **E-Mail** von _EVASYS_ zum Modul WSEG **suchen**,
- 1. auf den Umfragelink **klicken** und
- 1. _mindestens den quantitativen_ Teil zu Unterricht und Dozierenden **ausfüllen**.
- 1. **Vielen, herzlichen Dank** 🙏🏼 (_qualitative Freitextantworten sind optional und fliessen in die gemeinsame Retrospektive mit ein_) \n \
-\n \
-**Due date:** Der Befragungszeitraum ist bis Montag, 1. Juni 23:59 Uhr geöffnet. \n \
-"`"  --label important --no-editor -R https://gitlab.ti.bfh.ch/w-wseg/26-hs/$group \
-; done
-```
-
-```bash
-for group in {praxisprojekt-01-demo,praxisprojekt-02-demo}; do \
-glab issue create \
  --title "Abschlusspräsentation: Live-Demo und Retrospektive" \
  --description " \
  `echo "\
- Als Dozenten (@bkj1, @tem1) des Kurses WSEG möchten wir in der letzten Veranstaltung eine **maximal 15-minütige Abschlusspräsentation** erleben. Bei der Wahl der Präsentationsmittel seid ihr frei, ebenso welche Teammitglieder vortragen. Darin sollte eine gut vorbereitete Demonstration enthalten sein, welche den wichtigsten Funktionsumfang anhand einer oder mehrerer User-Journeys aufzeigt (ggf. Registrieren oder Einloggen / Inserieren / zweiten User in anderem Browser einloggen / Kontakt aufnehmen o.ä.). Eine Vorstellung der Ergebnisse euer Rituale _Review_ und _Planning_ ist nicht mehr notwendig. \n \
+Als Dozierende des Kurses WSEG möchten wir in der letzten Veranstaltung eine **maximal 15-minütige Abschlusspräsentation** erleben. Bei der Wahl der Präsentationsmittel seid ihr frei, ebenso welche Teammitglieder vortragen. Darin sollte eine gut vorbereitete Demonstration enthalten sein, welche den wichtigsten Funktionsumfang anhand einer oder mehrerer User-Journeys aufzeigt (ggf. Registrieren oder Einloggen / Inserieren / zweiten User in anderem Browser einloggen / Kontakt aufnehmen o.ä.). Eine Vorstellung der Ergebnisse euer Rituale _Review_ und _Planning_ ist nicht mehr notwendig. \n \
 - vorgeschlagene Inhalte: \n \
   - [ ] Ursprüngliche Businessidee, Organisation Team, ... \n \
   - [ ] Live-Demo (+ ggf. Erläuterung externer APIs/Frameworks) \n \
@@ -228,14 +211,14 @@ glab issue create \
 --title "Deliverable 4: aktualisierte README und SPA-Deployment auf Gitlab Pages" \
  --description " \
  `echo "\
- Als Dozenten (@bkj1, @tem1) des Kurses WSEG möchten wir spätestens eine Woche nach Modulabschluss eine **aktualisierte README** und eure **Single-Page-Application** (nur das Frontend!) **auf Gitlab-Pages** vorfinden. \n \
- \n \
- Hinweis: Es ist dabei unerheblich, wenn Inhalte aus dem Backend fehlen werden. Weiterhin brauchen auch keine [CORS](https://de.wikipedia.org/wiki/Cross-Origin_Resource_Sharing)-Regeln definiert werden, welche ggf. Zugriff auf eine lokal gestartete API-Instanz zulassen. \n \
+Als Dozierende des Kurses WSEG möchten wir spätestens eine Woche nach Modulabschluss eine **aktualisierte README** und eure **Single-Page-Application** (nur Frontend) **auf Gitlab-Pages** vorfinden. \n \
+\n \
+Hinweis: Es ist dabei unerheblich, falls Inhalte aus dem Backend fehlen werden. Weiterhin müssen auch keine [CORS](https://de.wikipedia.org/wiki/Cross-Origin_Resource_Sharing)-Regeln (siehe [Strapi-Dokumentation mit Beispiel](https://docs.strapi.io/cms/configurations/middlewares#cors)) definiert werden, welche ggf. Zugriff auf eine lokal gestartete API-Instanz zulassen. \n \
 - W-Fragen in README.md klären: \n \
-  - [ ] Wozu kann eure App verwendet werden? \n \
-  - [ ] Welchen Techstack für Frontend und Backend habt ihr verwendet? \n \
-  - [ ] Welche 3rd-Party Libraries (z.B. _Axios_) habt ihr für das Projekt nachträglich installiert? \n \
-  - [ ] Wie kann das Projekt von neuen Entwickler\*innen aufgesetzt werden? (Beschreibt die Schritte von &apos;git clone&apos; bis zu &apos;npm run dev(elop)&apos;). Dieser Artikel gibt gute Anhaltspunkte: https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/ \n \
+- [ ] Wozu kann eure App verwendet werden? \n \
+- [ ] Welchen Techstack für Frontend und Backend habt ihr verwendet? \n \
+- [ ] Welche 3rd-Party Libraries (z.B. _Axios_) habt ihr für das Projekt nachträglich installiert? \n \
+- [ ] Wie kann das Projekt von neuen Entwickler\*innen aufgesetzt werden? (Beschreibt die Schritte von &apos;git clone&apos; bis zu &apos;npm run dev(elop)&apos;). Dieser Artikel gibt gute Anhaltspunkte: https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/ \n \
  \n \
 - Ergänzt eure README durch die [Arc42-Vorlage aus der Sandbox](https://gitlab.ti.bfh.ch/w-wseg/26-hs/sandbox/-/blob/main/README.md#mvp): \n \
   - [ ] inkl. der selbstgewählten [Qualitätskriterien](https://gitlab.ti.bfh.ch/w-wseg/module/-/blob/26/hs/docs/slides/content/11/criteria.md) \n \
@@ -249,7 +232,9 @@ glab issue create \
 \n \
 **Due date:** Die erwähnten Gitlab-Pages sind spätestens 7 Tage nach dem Modulabschluss (letzte Semesterwoche) verfügbar. Dies ist ebenso der Zeitpunkt des spätesten Commits, welcher für die Beurteilung des Praxisprojekts gilt. \n \
 \n \
-**Projektabschluss 🏁:** Seid stolz auf eure gemeinsamen Leistungen dieses Semesters! Nach der schriftlichen Abschlussprüfung erhaltet ihr via IS-Academia auf offiziellem Wege eure individuelle Modulnote. Auf Anfrage wird die Bewertung des gemeinsamen Projekts mitgeteilt. \
+**Projektabschluss 🏁:** Seid stolz auf eure gemeinsamen Leistungen dieses Semesters! 🙌 Nach der schriftlichen Abschlussprüfung erhaltet ihr auf offiziellem Wege per IS-Academia eure individuelle Modulnote. Auf Anfrage wird die Bewertung des gemeinsamen Projekts mitgeteilt. \n \
+ \n \
+**Sunsetting 🌅:** Nach Notenbekanntgabe könnt ihr den Strapi-Prozess in eurem BFH-Node.js-Container beenden, diesen für ein anderes Projekt nutzen bzw. terminieren/kündigen. \
 "`"  --label important --no-editor -R https://gitlab.ti.bfh.ch/w-wseg/26-hs/$group \
 ; done
 ```
